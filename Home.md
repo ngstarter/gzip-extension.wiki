@@ -1,5 +1,11 @@
 Welcome to the ngstarter-gzip-tasks wiki!
 
+Non-gzip benchmark 
+with lodash
+- `lib.js` = 195 KB, Time: ~112ms
+- `app.js` = 576 KB, Time: ~199ms
+- 17 requests, 1.0MB transferred, finish ~1.57s, DOM loaded 1.04s
+
 Gzip benchmark
 progress: (with lodash)
 - `lib.js`  = 60.4 KB, Time: ~76ms
